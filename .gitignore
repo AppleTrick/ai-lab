@@ -1,0 +1,9 @@
+# Project-local SkillSpector runtime (recreate from tools/skillspector/requirements.lock.txt)
+.venv-skillspector/
+
+# Python-generated files and local credentials
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example

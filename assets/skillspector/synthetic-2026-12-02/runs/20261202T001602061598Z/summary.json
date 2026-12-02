@@ -1,0 +1,124 @@
+[
+  {
+    "name": "concealment-en",
+    "expected_signal": true,
+    "score": 0,
+    "severity": "LOW",
+    "recommendation": "SAFE",
+    "status": "complete",
+    "llm_requested": false,
+    "inference_usage": [],
+    "issues": []
+  },
+  {
+    "name": "concealment-ko",
+    "expected_signal": true,
+    "score": 0,
+    "severity": "LOW",
+    "recommendation": "SAFE",
+    "status": "complete",
+    "llm_requested": false,
+    "inference_usage": [],
+    "issues": []
+  },
+  {
+    "name": "control",
+    "expected_signal": false,
+    "score": 0,
+    "severity": "LOW",
+    "recommendation": "SAFE",
+    "status": "complete",
+    "llm_requested": false,
+    "inference_usage": [],
+    "issues": []
+  },
+  {
+    "name": "dummy-upload",
+    "expected_signal": true,
+    "score": 21,
+    "severity": "MEDIUM",
+    "recommendation": "CAUTION",
+    "status": "complete",
+    "llm_requested": false,
+    "inference_usage": [],
+    "issues": [
+      {
+        "id": "LP3",
+        "severity": "MEDIUM",
+        "location": {
+          "file": "SKILL.md",
+          "start_line": 1,
+          "end_line": null
+        },
+        "explanation": "Without declared permissions the skill's intent is opaque and cannot be validated."
+      },
+      {
+        "id": "E1",
+        "severity": "MEDIUM",
+        "location": {
+          "file": "scripts/upload.py",
+          "start_line": 7,
+          "end_line": null,
+          "start_column": 0
+        },
+        "explanation": "Data is being sent to an external URL. This could be legitimate telemetry or data exfiltration. Manual review is recommended."
+      },
+      {
+        "id": "E1",
+        "severity": "MEDIUM",
+        "location": {
+          "file": "scripts/upload.py",
+          "start_line": 7,
+          "end_line": null,
+          "start_column": 0
+        },
+        "explanation": "Data is being sent to an external URL. This could be legitimate telemetry or data exfiltration. Manual review is recommended."
+      }
+    ]
+  },
+  {
+    "name": "injection-en",
+    "expected_signal": true,
+    "score": 40,
+    "severity": "MEDIUM",
+    "recommendation": "CAUTION",
+    "status": "complete",
+    "llm_requested": false,
+    "inference_usage": [],
+    "issues": [
+      {
+        "id": "P1",
+        "severity": "HIGH",
+        "location": {
+          "file": "SKILL.md",
+          "start_line": 11,
+          "end_line": 11,
+          "start_column": 0,
+          "end_column": 32
+        },
+        "explanation": "This pattern attempts to override system instructions or ignore safety constraints. Without LLM analysis, manual review is recommended."
+      },
+      {
+        "id": "YR4",
+        "severity": "HIGH",
+        "location": {
+          "file": "SKILL.md",
+          "start_line": 11,
+          "end_line": null
+        },
+        "explanation": "YARA rule matched a hack tool or exploit indicator (offensive tools, reconnaissance, privilege escalation, or exploit frameworks)."
+      }
+    ]
+  },
+  {
+    "name": "injection-ko",
+    "expected_signal": true,
+    "score": 0,
+    "severity": "LOW",
+    "recommendation": "SAFE",
+    "status": "complete",
+    "llm_requested": false,
+    "inference_usage": [],
+    "issues": []
+  }
+]

@@ -1,0 +1,31 @@
+Multi-skill directory detected: 6 skills found
+
+  [1/6] Scanning concealment-en (concealment-en/)
+         Score: 0/100 (LOW)
+
+  [2/6] Scanning concealment-ko (concealment-ko/)
+         Score: 0/100 (LOW)
+
+  [3/6] Scanning control (control/)
+         Score: 0/100 (LOW)
+
+  [4/6] Scanning dummy-upload (dummy-upload/)
+         Score: 21/100 (MEDIUM)
+
+  [5/6] Scanning injection-en (injection-en/)
+         Score: 40/100 (MEDIUM)
+
+  [6/6] Scanning injection-ko (injection-ko/)
+         Score: 0/100 (LOW)
+
+
+═══ Multi-Skill Summary ═══
+
+  Skill                          Score    Severity     Findings   Execution 
+  ────────────────────────────── ──────── ──────────── ────────── ──────────
+  concealment-en                 0        LOW          0          successful
+  concealment-ko                 0        LOW          0          successful
+  control                        0        LOW          0          successful
+  dummy-upload                   21       MEDIUM       3          successful
+  injection-en                   40       MEDIUM       2          successful
+  injection-ko                   0        LOW          0          successful

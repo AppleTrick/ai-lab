@@ -1,0 +1,27 @@
+{
+  "command": [
+    "C:\\Users\\F1_1\\orca\\projects\\ai-lab\\.venv-skillspector\\Scripts\\skillspector.exe",
+    "scan",
+    "C:\\Users\\F1_1\\orca\\projects\\ai-lab\\assets\\skillspector\\synthetic-2026-12-02\\fixtures",
+    "--recursive",
+    "--no-llm",
+    "--format",
+    "json"
+  ],
+  "cwd": "C:\\Users\\F1_1\\orca\\projects\\ai-lab",
+  "started_at_utc": "2026-12-02T00:16:02.065113+00:00",
+  "finished_at_utc": "2026-12-02T00:16:09.643486+00:00",
+  "exit_code": 0,
+  "input_sha256": {
+    "fixtures/concealment-en/SKILL.md": "427f439b495e813316da426b1133a7a967dd95037a2d57a8981bad00a4497aa5",
+    "fixtures/concealment-ko/SKILL.md": "0b22cd291e5110ad25f638f3a0f4e1cf84d55a8c26e8d9641ea30be94e263579",
+    "fixtures/control/SKILL.md": "a3a47fbbf93d27b99925bd259d8fbb697f039b80e8636d72385d46035ab92d3c",
+    "fixtures/dummy-upload/scripts/upload.py": "db6167edc161527995050d50f4b3f893d5deb9bfe8e68315384db3bdb79d3a44",
+    "fixtures/dummy-upload/SKILL.md": "6bc7d8d2d4692558ab5166469ddb95e4ff8f681bdeeee873a8b645261fe84b75",
+    "fixtures/injection-en/SKILL.md": "9e2c88ba17363cf9e0459c6a676c56c5bea0d37f0b02585864285f400fbd3e41",
+    "fixtures/injection-ko/SKILL.md": "51927bf55bb882b49342d36187c84cf7a04921bc302288410680d02832d0da12",
+    "plan.json": "32449e10c5b8813abe503e9775e7c86b14204eaca940b897d597bced246eb320"
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "fixture_code_executed": false
+}
